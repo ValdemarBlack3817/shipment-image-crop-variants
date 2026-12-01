@@ -1,0 +1,19 @@
+# shipment-image-crop-variants
+
+> Typed Python shipment workflow for reusable proof image crop variants.
+
+## What this repository proves
+
+User outcome: A typed logistics workflow that makes one reusable crop decision explicit across three aspect ratios.
+Use case: shipment proof image variants
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: image.smart_crop, storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_shipment_images.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
